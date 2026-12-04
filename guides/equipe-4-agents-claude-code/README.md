@@ -8,7 +8,7 @@ Tu as commenté **ÉQUIPE** ? Voici le guide promis pour construire une équipe 
 
 Le lien de notre **vidéo originale, avec les étapes de création**, figure ici :
 
-**[▶️ Regarder le tutoriel (vidéo MP4)](VIDEO_URL)**
+**[▶️ Regarder le tutoriel vidéo Mulango IA (1 min 03 s)](https://d2ol7oe51mr4n9.cloudfront.net/user_3MYry4ZIZSeuqV3ZAnWfHGo4h8C/5440cdbc-fc4f-44a5-8f95-3349e4d6b7f2.mp4)**
 
 ## 1. Installer Claude Code
 
