@@ -10,7 +10,11 @@ Ce guide propose **31 pistes de projets réalisables sous conditions**, pas 31 a
 
 ## 🎥 Tutoriel vidéo Mulango IA
 
-**Vidéo complémentaire originale :** le lien vers notre démonstration sera placé ici après son export et sa mise en ligne.
+**[▶️ Regarder le tutoriel vidéo Mulango IA (1 min 07 s)](https://d2ol7oe51mr4n9.cloudfront.net/user_3MYry4ZIZSeuqV3ZAnWfHGo4h8C/dd01fac6-2870-4c9a-ac02-7e6a1654b498.mp4)** — MP4 vertical avec voix française et animations originales.
+
+📥 **[Télécharger le MP4 pour le regarder sur téléphone](https://d2ol7oe51mr4n9.cloudfront.net/user_3MYry4ZIZSeuqV3ZAnWfHGo4h8C/dd01fac6-2870-4c9a-ac02-7e6a1654b498.mp4)**
+
+L'hébergement vidéo se fait sur un serveur média externe ; GitHub héberge ici le guide et les liens de distribution. La vidéo contient des schémas pédagogiques, pas des captures de manipulations effectivement réalisées sur une télévision ou un routeur.
 
 Le tutoriel explique les trois scénarios sûrs ci-dessous. Il ne reproduit pas la vidéo originale d'un autre créateur.
 
