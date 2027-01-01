@@ -1,6 +1,6 @@
 # 📱 WINDOWS : des programmes Windows sur ton téléphone Android
 
-**Par Avancées technologiques (MARILTECH)** · Mardochée Mulango · 1er janvier 2027
+**Par Avancées technologiques** · 1er janvier 2027
 
 **PocketNT** est une application gratuite, au code ouvert (licence GPL-3.0). Elle fait tourner de vrais programmes Windows sur Android, sans ordinateur et sans machine virtuelle.
 

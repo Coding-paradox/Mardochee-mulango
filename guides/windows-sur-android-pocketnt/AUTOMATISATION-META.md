@@ -2,12 +2,9 @@
 
 **Page :** Avancées technologiques
 
-**Vidéo :** Mardochée Mulango montre comment faire tourner des programmes Windows sur un téléphone Android avec PocketNT.
+**Vidéo :** Comment faire tourner des programmes Windows sur un téléphone Android avec PocketNT.
 
 **Mot-clé dans les commentaires :** `WINDOWS`
-
-**Guide public à envoyer :**
-https://github.com/Coding-paradox/Mardochee-mulango/blob/main/guides/windows-sur-android-pocketnt/README.md
 
 ## Champs à renseigner
 
@@ -23,15 +20,18 @@ https://github.com/Coding-paradox/Mardochee-mulango/blob/main/guides/windows-sur
 ### Message privé à copier
 
 ```text
-👋 Salut ! Merci d'avoir écrit WINDOWS sous ma vidéo ! 📱
+👋 Salut ! Merci d'avoir écrit WINDOWS ! 📱
 
-🎁 Voici ton guide gratuit : ce qu'il te faut, l'installation en 3 étapes et les programmes qui marchent :
+Voici le guide PocketNT :
 
-https://github.com/Coding-paradox/Mardochee-mulango/blob/main/guides/windows-sur-android-pocketnt/README.md
+1️⃣ Vérifie ton téléphone : Android 10 ou plus, processeur arm64, 14 Go libres.
+2️⃣ Télécharge l'APK sur le site officiel : https://pocketnt.com
+3️⃣ Ouvre l'application, choisis ta langue, puis touche « Download and install » (6,4 Go, en Wi-Fi).
 
-⚠️ Vérifie d'abord : Android 10 ou plus et 14 Go libres.
+✅ Ça marche : Firefox, LibreOffice, VS Code, VLC, 7-Zip, Notepad++
+⚠️ Il faut une licence Windows 11. Beaucoup de programmes ne démarrent pas encore. N'y mets pas tes mots de passe importants.
 
-🔔 Abonne-toi à Avancées technologiques pour ne rien rater ! 🚀
+🔔 Abonne-toi à Avancées technologiques !
 ```
 
 ### Réponse publique à copier
