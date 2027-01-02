@@ -20,29 +20,21 @@
 ### Message privé à copier
 
 ```text
-👋 Salut ! Merci d'avoir écrit MINI ! 🤖
+👋 Salut ! Merci d'avoir écrit MINI sous ma vidéo ! 🤖
 
-Ton assistant IA en 5 étapes :
+🎁 Voici ton guide gratuit : le matériel, les 5 étapes, les commandes à copier et les conseils de sécurité :
 
-1️⃣ Un Raspberry Pi 5 (4 ou 8 Go) et son alimentation officielle.
-2️⃣ Avec Raspberry Pi Imager, écris « Raspberry Pi OS Lite (64-bit) » sur une carte microSD (16 Go ou plus) et active SSH.
-3️⃣ Branche le réseau et le courant.
-4️⃣ Depuis ton PC : ssh nom@adresse-du-pi
-Puis : curl -fsSL https://openclaw.ai/install.sh | bash
-5️⃣ Lance : openclaw onboard --install-daemon
-Choisis ton modèle d'IA, puis Telegram (crée ton bot avec @BotFather).
+https://github.com/Coding-paradox/Mardochee-mulango/blob/main/guides/mini-ordinateur-agent-ia/README.md
 
-⚠️ Le modèle d'IA est souvent payant : fixe une limite de dépense. Ne lui donne ni mots de passe, ni accès bancaire.
+⚠️ Le modèle d'IA est souvent payant : fixe une limite de dépense avant de commencer.
 
-📘 Guide officiel : https://docs.openclaw.ai
-
-🔔 Abonne-toi à Avancées technologiques !
+🔔 Abonne-toi à Avancées technologiques pour ne rien rater ! 🚀
 ```
 
 ### Réponse publique à copier
 
 ```text
-📩 C'est envoyé ! Regarde tes messages privés (et tes demandes de messages). Que ferais-tu faire à ton assistant ? 👇
+📩 C'est envoyé ! Regarde tes messages privés (et tes demandes de messages). Quelle tâche donnerais-tu à ton assistant ? 👇
 ```
 
 ## Activation
